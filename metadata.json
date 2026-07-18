@@ -1,0 +1,6 @@
+{
+  "name": "Pallas TPU Kernel Visualizer",
+  "description": "An interactive, Scratch-style visual block editor and validator for JAX Pallas kernels targeting the Google Ironwood TPU (TPU7x).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
